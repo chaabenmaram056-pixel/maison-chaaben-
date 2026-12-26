@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="150" fill="#1a1a1a"/>
+  
+  <!-- Gold border -->
+  <rect x="8" y="8" width="384" height="134" fill="none" stroke="#d4af37" stroke-width="3"/>
+  
+  <!-- Left circle with KA -->
+  <circle cx="80" cy="75" r="50" fill="none" stroke="#d4af37" stroke-width="2"/>
+  
+  <!-- Decorative leaf top left -->
+  <path d="M 80 20 L 75 35 L 80 32 L 85 35 Z" fill="#d4af37"/>
+  
+  <!-- Text KA -->
+  <text x="80" y="90" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#d4af37" text-anchor="middle" letter-spacing="2">KA</text>
+  
+  <!-- Decorative dots -->
+  <circle cx="60" cy="115" r="2" fill="#d4af37"/>
+  <circle cx="100" cy="115" r="2" fill="#d4af37"/>
+  
+  <!-- Vertical separator -->
+  <line x1="140" y1="40" x2="140" y2="110" stroke="#d4af37" stroke-width="1.5"/>
+  
+  <!-- Right text -->
+  <text x="210" y="70" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#d4af37" letter-spacing="3">KATKOUT</text>
+  <text x="210" y="90" font-family="Georgia, serif" font-size="14" fill="#d4af37" letter-spacing="4">ART</text>
+  <text x="210" y="105" font-family="Georgia, serif" font-size="10" fill="#d4af37" letter-spacing="2">HANDMADE ARTISAN CREATIONS</text>
+  
+  <!-- Decorative line -->
+  <line x1="330" y1="65" x2="360" y2="65" stroke="#d4af37" stroke-width="1"/>
+</svg>
